@@ -1,0 +1,33 @@
+{
+  "name": "@septerional/cogit",
+  "version": "0.1.0",
+  "description": "Cogit CLI - Local-first command-line tool for managing Cogits offline",
+  "main": "bin/cogit.js",
+  "type": "module",
+  "bin": {
+    "cogit": "./bin/cogit.js"
+  },
+  "keywords": [
+    "cogit",
+    "septerional",
+    "cli",
+    "markdown",
+    "knowledge"
+  ],
+  "author": "Septerional",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/septerional/cogit.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "fs-extra": "^11.3.4",
+    "js-yaml": "^4.1.1",
+    "ora": "^9.3.0"
+  }
+}
